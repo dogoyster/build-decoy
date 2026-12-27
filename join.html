@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Decoy · 같이 만들기</title>
-<meta property="og:title" content="Decoy">
+<title>네모 · 같이 만들기</title>
+<meta property="og:title" content="네모 · Decoy">
 <meta property="og:description" content="같이 블럭 쌓아요 · Come build with me">
 <link rel="stylesheet" href="style.css">
 <style>
@@ -16,12 +16,12 @@
 </head>
 <body>
 <main>
-  <header><span class="dot" aria-hidden="true"></span><a href="./">Decoy</a></header>
+  <header><span class="dot" aria-hidden="true"></span><a id="brand" href="./">네모</a></header>
   <h1 id="title">같이 블럭 쌓아요</h1>
-  <p id="desc">친구가 Decoy에서 함께 만들자고 초대했어요.</p>
-  <a class="open" id="open" href="#">Decoy에서 열기</a>
+  <p id="desc">친구가 네모에서 함께 만들자고 초대했어요.</p>
+  <a class="open" id="open" href="#">네모에서 열기</a>
   <p class="sub" id="store">앱이 없다면 <a href="https://apps.apple.com/app/id6838769878">App Store에서 받기</a></p>
-  <footer>© 2026 Decoy</footer>
+  <footer id="owner">© 2026 네모</footer>
 </main>
 <script>
   // 방 코드는 앱이 만드는 6글자만 받는다
@@ -30,6 +30,9 @@
   var en = !/^ko/i.test(navigator.language || "");
   if (en) {
     document.documentElement.lang = "en";
+    document.title = "Decoy · Build together";
+    document.getElementById("brand").textContent = "Decoy";
+    document.getElementById("owner").textContent = "© 2026 Decoy";
     document.getElementById("title").textContent = "Come build with me";
     document.getElementById("desc").textContent = "A friend invited you to build together in Decoy.";
     document.getElementById("open").textContent = "Open in Decoy";
